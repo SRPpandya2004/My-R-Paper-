@@ -4,7 +4,6 @@ import time
 from app.core.model import InsightFaceModel
 from app.core.faiss_index import FaissIndex
 
-
 # -----------------------------
 # Image Quality
 # -----------------------------
