@@ -2,7 +2,6 @@ import faiss
 import numpy as np
 import time
 
-
 class MultiFaiss:
     def __init__(self, dim=512):
         self.dim = dim
